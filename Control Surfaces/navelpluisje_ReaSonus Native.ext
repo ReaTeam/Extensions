@@ -1,6 +1,6 @@
 @description ReaSonus Native
 @author Navelpluisje
-@version 0.12.1
+@version 0.13.0
 @changelog
   ## What's Changed
 
@@ -17,7 +17,9 @@
   [win64] reaper_ReasonusNative-x64.dll https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-x64.dll
   [win32] reaper_ReasonusNative-x86.dll https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-x86.dll
   [darwin64] reaper_ReasonusNative-arm64-x86_64.dylib https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-arm64-x86_64.dylib
+  [linux64] reaper_ReasonusNative-x86_64.so https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-x86_64.so
   ReaSonus/en-US.ini https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/en-US.ini
+  ReaSonus/changelog.ini https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/changelog.ini
 @link
   Documentation https://reasonus.net
   Report Issue https://github.com/navelpluisje/Reasonus-Native/issues
