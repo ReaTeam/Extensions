@@ -1,15 +1,31 @@
 @description ReaSonus Native
 @author Navelpluisje
-@version 0.12.1
+@version 0.13.0
 @changelog
   ## What's Changed
 
   This release has the following bug fixes:
 
+  ### All devices
+
+  - Add API calls to make some ReaSonus features available via a reaScript
+  - Improve JS Plugin hadling for last touched parameter and plugin mapping
+  - Momentary RWD and FFWD buttons
+  - Support ReaperPkg. Installer for reaper extensions and more
+  - Fixed a bug where the translations were not loaded when there was no Control Surface defined yet
+  - Added support for Linux with x86_64 and aarch64 architecture
+
   ### FaderPort V2
 
-  - Fixed issue where automation in touch mode did not stop on fader touch end
-  - Fixed issue where pan with encoder did not write automation (Touch does not work)
+  - Set custom colors for the Automation buttons
+  - Single Point automation
+  - Implement Flip Pan
+  - Add a display widget
+  - Update the settings page
+
+  ### FaderPort 8/16
+
+  - Improved support for JSFX for both plugin control and plugin mapping
 
   Thanx to everyone reporting issues and help me debug them.
 @provides
@@ -17,7 +33,10 @@
   [win64] reaper_ReasonusNative-x64.dll https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-x64.dll
   [win32] reaper_ReasonusNative-x86.dll https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-x86.dll
   [darwin64] reaper_ReasonusNative-arm64-x86_64.dylib https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-arm64-x86_64.dylib
+  [linux64] reaper_ReasonusNative-x86_64.so https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-x86_64.so
+  [linux-aarch64]  reaper_ReasonusNative-aarch64.so https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/reaper_ReasonusNative-aarch64.so
   ReaSonus/en-US.ini https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/en-US.ini
+  ReaSonus/changelog.ini https://github.com/navelpluisje/Reasonus-Native/releases/download/$version/changelog.ini
 @link
   Documentation https://reasonus.net
   Report Issue https://github.com/navelpluisje/Reasonus-Native/issues
