@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="ReaTeam Extensions" commit="8348b5c0925d0eafa99fd117fe76bc5314490a27">
+<index version="1" name="ReaTeam Extensions" commit="f67f93fa8be8c5292ffef6852a5ce440b4fa9656">
   <category name="API">
     <reapack name="ak5k_ReaBlink.ext" type="extension" desc="ReaBlink: Ableton Link REAPER plug-in extension">
       <metadata>
@@ -2947,6 +2947,42 @@ Thanx to everyone reporting issues and help me debug them.]]></changelog>
         <source platform="darwin64" file="reaper_ReasonusNative-arm64-x86_64.dylib">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.12.1/reaper_ReasonusNative-arm64-x86_64.dylib</source>
         <source file="ReaSonus/en-US.ini">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.12.1/en-US.ini</source>
       </version>
+      <version name="0.13.0" author="Navelpluisje" time="2026-12-17T17:14:21Z">
+        <changelog><![CDATA[## What's Changed
+
+This release has the following bug fixes:
+
+### All devices
+
+- Add API calls to make some ReaSonus features available via a reaScript
+- Improve JS Plugin hadling for last touched parameter and plugin mapping
+- Momentary RWD and FFWD buttons
+- Support ReaperPkg. Installer for reaper extensions and more
+- Fixed a bug where the translations were not loaded when there was no Control Surface defined yet
+- Added support for Linux with x86_64 and aarch64 architecture
+
+### FaderPort V2
+
+- Set custom colors for the Automation buttons
+- Single Point automation
+- Implement Flip Pan
+- Add a display widget
+- Update the settings page
+
+### FaderPort 8/16
+
+- Improved support for JSFX for both plugin control and plugin mapping
+
+Thanx to everyone reporting issues and help me debug them.]]></changelog>
+        <source platform="darwin-arm64" file="reaper_ReasonusNative-arm64-x86_64.dylib">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-arm64-x86_64.dylib</source>
+        <source platform="win64" file="reaper_ReasonusNative-x64.dll">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x64.dll</source>
+        <source platform="win32" file="reaper_ReasonusNative-x86.dll">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x86.dll</source>
+        <source platform="darwin64" file="reaper_ReasonusNative-arm64-x86_64.dylib">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-arm64-x86_64.dylib</source>
+        <source platform="linux64" file="reaper_ReasonusNative-x86_64.so">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x86_64.so</source>
+        <source platform="linux-aarch64" file="reaper_ReasonusNative-aarch64.so">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-aarch64.so</source>
+        <source file="ReaSonus/en-US.ini">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/en-US.ini</source>
+        <source file="ReaSonus/changelog.ini">https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/changelog.ini</source>
+      </version>
     </reapack>
     <reapack name="ruxton_TascamUS2400.ext" type="extension" desc="Tascam US-2400 Control Surface Native Mode">
       <metadata>
@@ -4391,6 +4427,19 @@ drop 32-bit intel mac support]]></changelog>
         <source platform="darwin64" file="reaper_reallm-x86_64.dylib">https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-x86_64.dylib</source>
         <source platform="linux64" file="reaper_reallm-x86_64.so">https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-x86_64.so</source>
         <source platform="windows-arm64ec" file="reaper_reallm-arm64ec.dll">https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-arm64ec.dll</source>
+      </version>
+      <version name="0.9.0" author="ak5k" time="2026-12-17T17:15:03Z">
+        <changelog><![CDATA[lots of minor bug fixes
+more project overhauling]]></changelog>
+        <source platform="linux-aarch64" file="reaper_reallm-aarch64.so">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-aarch64.so</source>
+        <source platform="darwin-arm64" file="reaper_reallm-arm64.dylib">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-arm64.dylib</source>
+        <source platform="linux-armv7l" file="reaper_reallm-armv7l.so">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-armv7l.so</source>
+        <source platform="linux32" file="reaper_reallm-i686.so">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-i686.so</source>
+        <source platform="win64" file="reaper_reallm-x64.dll">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x64.dll</source>
+        <source platform="win32" file="reaper_reallm-x86.dll">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86.dll</source>
+        <source platform="darwin64" file="reaper_reallm-x86_64.dylib">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.dylib</source>
+        <source platform="linux64" file="reaper_reallm-x86_64.so">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.so</source>
+        <source platform="windows-arm64ec" file="reaper_reallm-arm64ec.dll">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-arm64ec.dll</source>
       </version>
     </reapack>
     <reapack name="frabert_ogler.ext" type="extension" desc="Ogler: FX video plugin for using GLSL shaders in REAPER">
