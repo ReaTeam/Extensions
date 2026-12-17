@@ -1,10 +1,9 @@
 @description ReaLlm: REAPER Low latency monitoring plug-in extension
 @author ak5k
-@version 0.8.0
+@version 0.9.0
 @changelog
-  route traversing bugfix
-  major project overhaul
-  drop 32-bit intel mac support
+  lots of minor bug fixes
+  more project overhauling
 @provides
   [linux-aarch64] reaper_reallm-aarch64.so https://github.com/ak5k/reallm/releases/download/v$version/$path
   [darwin-arm64] reaper_reallm-arm64.dylib https://github.com/ak5k/reallm/releases/download/v$version/$path
