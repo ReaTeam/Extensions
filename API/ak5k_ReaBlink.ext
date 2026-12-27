@@ -1,18 +1,21 @@
 @description ReaBlink: Ableton Link REAPER plug-in extension
 @author ak5k
-@version 0.5.7
-@changelog SetPuppet option to not push local tempo changes to Link session.
+@version 0.6.0
+@changelog
+  improve stability
+  improve sync
+  fix lots of bugs
+  project overhaul
 @provides
-  [win64] reaper_reablink-x64.dll https://github.com/ak5k/reablink/releases/download/$version/$path
-  [script main] ReaBlink_Monitor.lua https://github.com/ak5k/reablink/releases/download/$version/$path
-  [win32] reaper_reablink-x86.dll https://github.com/ak5k/reablink/releases/download/$version/$path
-  [linux32] reaper_reablink-i686.so https://github.com/ak5k/reablink/releases/download/$version/$path
-  [linux64] reaper_reablink-x86_64.so https://github.com/ak5k/reablink/releases/download/$version/$path
-  [linux-armv7l] reaper_reablink-armv7l.so https://github.com/ak5k/reablink/releases/download/$version/$path
-  [linux-aarch64] reaper_reablink-aarch64.so https://github.com/ak5k/reablink/releases/download/$version/$path
-  [darwin-arm64] reaper_reablink-arm64.dylib https://github.com/ak5k/reablink/releases/download/$version/$path
-  [darwin64] reaper_reablink-x86_64.dylib https://github.com/ak5k/reablink/releases/download/$version/$path
-  [darwin32] reaper_reablink-i386.dylib https://github.com/ak5k/reablink/releases/download/$version/$path
+  [win64] reaper_reablink-x64.dll https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [script main] ReaBlink_Monitor.lua https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [win32] reaper_reablink-x86.dll https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [linux32] reaper_reablink-i686.so https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [linux64] reaper_reablink-x86_64.so https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [linux-armv7l] reaper_reablink-armv7l.so https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [linux-aarch64] reaper_reablink-aarch64.so https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [darwin-arm64] reaper_reablink-arm64.dylib https://github.com/ak5k/reablink/releases/download/v$version/$path
+  [darwin64] reaper_reablink-x86_64.dylib https://github.com/ak5k/reablink/releases/download/v$version/$path
 @screenshot https://i.imgur.com/Q8PZUIk.gif
 @about
   REAPER Plug-In Extension providing ReaScript bindings for Ableton Link session, and Ableton Link Test Plan compliant implementations (Master/Puppet modes) for REAPER. 
