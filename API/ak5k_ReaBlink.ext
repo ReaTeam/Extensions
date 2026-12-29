@@ -1,11 +1,9 @@
 @description ReaBlink: Ableton Link REAPER plug-in extension
 @author ak5k
-@version 0.6.0
+@version 0.6.1
 @changelog
-  improve stability
-  improve sync
-  fix lots of bugs
-  project overhaul
+  support older linux systems
+  fix crash on linux computers with older cpus
 @provides
   [win64] reaper_reablink-x64.dll https://github.com/ak5k/reablink/releases/download/v$version/$path
   [script main] ReaBlink_Monitor.lua https://github.com/ak5k/reablink/releases/download/v$version/$path
