@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="ReaTeam Extensions" commit="5afa002bf4582cda7c68004bf75dfb06fd1b1d51">
+<index version="1" name="ReaTeam Extensions" commit="c8617e4f0c13f9db06e8fcc116aaba2654da46fb">
   <category name="API">
     <reapack name="ak5k_ReaBlink.ext" type="extension" desc="ReaBlink: Ableton Link REAPER plug-in extension">
       <metadata>
@@ -197,6 +197,19 @@ project overhaul]]></changelog>
         <source platform="linux-aarch64" file="reaper_reablink-aarch64.so">https://github.com/ak5k/reablink/releases/download/v0.6.0/reaper_reablink-aarch64.so</source>
         <source platform="darwin-arm64" file="reaper_reablink-arm64.dylib">https://github.com/ak5k/reablink/releases/download/v0.6.0/reaper_reablink-arm64.dylib</source>
         <source platform="darwin64" file="reaper_reablink-x86_64.dylib">https://github.com/ak5k/reablink/releases/download/v0.6.0/reaper_reablink-x86_64.dylib</source>
+      </version>
+      <version name="0.6.1" author="ak5k" time="2026-12-29T23:27:55Z">
+        <changelog><![CDATA[support older linux systems
+fix crash on linux computers with older cpus]]></changelog>
+        <source platform="win64" file="reaper_reablink-x64.dll">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-x64.dll</source>
+        <source main="main" type="script" file="ReaBlink_Monitor.lua">https://github.com/ak5k/reablink/releases/download/v0.6.1/ReaBlink_Monitor.lua</source>
+        <source platform="win32" file="reaper_reablink-x86.dll">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-x86.dll</source>
+        <source platform="linux32" file="reaper_reablink-i686.so">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-i686.so</source>
+        <source platform="linux64" file="reaper_reablink-x86_64.so">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-x86_64.so</source>
+        <source platform="linux-armv7l" file="reaper_reablink-armv7l.so">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-armv7l.so</source>
+        <source platform="linux-aarch64" file="reaper_reablink-aarch64.so">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-aarch64.so</source>
+        <source platform="darwin-arm64" file="reaper_reablink-arm64.dylib">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-arm64.dylib</source>
+        <source platform="darwin64" file="reaper_reablink-x86_64.dylib">https://github.com/ak5k/reablink/releases/download/v0.6.1/reaper_reablink-x86_64.dylib</source>
       </version>
     </reapack>
     <reapack name="ak5k_ReaMCULive Programmable ReaScript API control surface extension.ext" type="extension" desc="ReaMCULive: Programmable ReaScript API control surface extension">
@@ -4455,6 +4468,19 @@ more project overhauling]]></changelog>
         <source platform="darwin64" file="reaper_reallm-x86_64.dylib">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.dylib</source>
         <source platform="linux64" file="reaper_reallm-x86_64.so">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.so</source>
         <source platform="windows-arm64ec" file="reaper_reallm-arm64ec.dll">https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-arm64ec.dll</source>
+      </version>
+      <version name="0.9.1" author="ak5k" time="2026-12-29T23:28:08Z">
+        <changelog><![CDATA[support older linux systems
+fix crash on linux computers with older cpus]]></changelog>
+        <source platform="linux-aarch64" file="reaper_reallm-aarch64.so">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-aarch64.so</source>
+        <source platform="darwin-arm64" file="reaper_reallm-arm64.dylib">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-arm64.dylib</source>
+        <source platform="linux-armv7l" file="reaper_reallm-armv7l.so">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-armv7l.so</source>
+        <source platform="linux32" file="reaper_reallm-i686.so">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-i686.so</source>
+        <source platform="win64" file="reaper_reallm-x64.dll">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-x64.dll</source>
+        <source platform="win32" file="reaper_reallm-x86.dll">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-x86.dll</source>
+        <source platform="darwin64" file="reaper_reallm-x86_64.dylib">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-x86_64.dylib</source>
+        <source platform="linux64" file="reaper_reallm-x86_64.so">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-x86_64.so</source>
+        <source platform="windows-arm64ec" file="reaper_reallm-arm64ec.dll">https://github.com/ak5k/reallm/releases/download/v0.9.1/reaper_reallm-arm64ec.dll</source>
       </version>
     </reapack>
     <reapack name="frabert_ogler.ext" type="extension" desc="Ogler: FX video plugin for using GLSL shaders in REAPER">
